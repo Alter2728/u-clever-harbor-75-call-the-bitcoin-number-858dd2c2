@@ -8,13 +8,14 @@ directory. Python 3 standard library only, deterministic.
 
 import os
 
-CALL = (
-    "Bitcoin trades at $46,240 at 00:00 UTC on 8 December 2026. "
+PRICE_CALL = "Bitcoin trades at $46,240 at 00:00 UTC on 8 December 2026."
+REASONING = (
     "Shorts cover into the 9 December FOMC decision after the "
     "$42,000 flush, lifting Bitcoin 5.7% from $43,760 as $380 "
     "million of short liquidations clear $45,500 before a "
     "priced-in 25bp hike caps the bounce."
 )
+CALL = PRICE_CALL + " " + REASONING
 
 
 def main() -> None:
